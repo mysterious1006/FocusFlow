@@ -12,7 +12,7 @@ FocusFlow is a premium SaaS productivity landing page built with semantic HTML5,
 - **Responsive at All Screen Sizes**: Tailored layouts for 390px (mobile), 768px (tablet), 1024px, and 1440px (desktop) with zero horizontal overflow.
 - **Sticky Navbar**: Smooth blurred sticky navigation with accessible mobile hamburger menu.
 - **Micro-Interactions**: Scroll-reveal animations via `IntersectionObserver` (respects `prefers-reduced-motion`).
-- **Hidden Easter Egg**: Click the logo 5 times to reveal focus mode.
+- **No Hidden Easter Egg**
 
 ## Tech Stack
 
