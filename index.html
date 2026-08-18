@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="FocusFlow helps you turn a crowded day into one clear focus."
+    >
+
+    <title>
+        FocusFlow — Your Day, Without the Noise
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION
+         ========================================= -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+
+            <!-- BRAND -->
+
+            <a
+                href="#hero"
+                class="brand"
+                id="brandLogo"
+            >
+
+                <span
+                    class="brand-icon"
+                    aria-hidden="true"
+                >
+                    <span class="brand-dot"></span>
+                </span>
+
+                <span>
+                    FocusFlow
+                </span>
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button
+                class="mobile-menu-button"
+                id="mobileMenuButton"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- NAVIGATION LINKS -->
+
+            <div
+                class="nav-links"
+                id="navLinks"
+            >
+
+                <a href="#product">
+                    Product
+                </a>
+
+                <a href="#how-it-works">
+                    How it Works
+                </a>
+
+                <button
+                    class="nav-link-button"
+                    id="signInButton"
+                >
+                    Sign In
+                </button>
+
+                <button
+                    class="nav-signup"
+                    id="signUpButton"
+                >
+                    Get Started
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- =========================================
+             HERO
+             ========================================= -->
+
+        <section
+            class="hero section"
+            id="hero"
+        >
+
+            <div class="hero-container">
+
+
+                <!-- HERO CONTENT -->
+
+                <div class="hero-content reveal">
+
+                    <p class="eyebrow">
+                        A CALMER WAY TO GET THINGS DONE
+                    </p>
+
+
+                    <h1 class="hero-title">
+
+                        Your day,
+                        <br>
+
+                        without the
+                        <span>noise.</span>
+
+                    </h1>
+
+
+                    <p class="hero-description">
+
+                        Turn a messy to-do list into one clear
+                        focus session at a time.
+
+                    </p>
+
+
+                    <div class="hero-actions">
+
+                        <button
+                            class="button button-primary"
+                            id="heroSignUpButton"
+                        >
+                            Start Focusing
+                        </button>
+
+
+                        <a
+                            href="#how-it-works"
+                            class="button button-secondary"
+                        >
+                            See how it works
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================================
+                     PRODUCT PREVIEW
+                     ========================================= -->
+
+                <div
+                    class="product-demo reveal"
+                    id="product"
+                >
+
+
+                    <!-- FOCUS SELECTOR -->
+
+                    <div class="focus-selector">
+
+                        <p class="selector-label">
+                            WHAT SHOULD YOU FOCUS ON?
+                        </p>
+
+
+                        <div
+                            class="focus-options"
+                            role="group"
+                            aria-label="Choose your focus"
+                        >
+
+                            <button
+                                class="focus-option"
+                                data-focus="portfolio"
+                            >
+                                Finish Portfolio
+                            </button>
+
+
+                            <button
+                                class="focus-option active"
+                                data-focus="interview"
+                            >
+                                Prepare Interview
+                            </button>
+
+
+                            <button
+                                class="focus-option"
+                                data-focus="dsa"
+                            >
+                                Study DSA
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PRODUCT CARD -->
+
+                    <div class="focus-card">
+
+
+                        <!-- PRODUCT BRAND -->
+
+                        <div class="product-brand">
+
+                            <span class="mini-brand-icon">
+                                <span></span>
+                            </span>
+
+                            <span>
+                                FOCUSFLOW
+                            </span>
+
+                        </div>
+
+
+
+                        <div class="focus-card-content">
+
+
+                            <p class="card-label">
+                                TODAY'S FOCUS
+                            </p>
+
+
+                            <h2 id="focusTitle">
+                                Prepare Interview
+                            </h2>
+
+
+
+                            <!-- PROGRESS -->
+
+                            <div class="progress-row">
+
+                                <div class="progress-track">
+
+                                    <div
+                                        class="progress-fill"
+                                        id="focusProgress"
+                                    ></div>
+
+                                </div>
+
+
+                                <span
+                                    class="progress-value"
+                                    id="focusPercentage"
+                                >
+                                    75%
+                                </span>
+
+                            </div>
+
+
+
+                            <!-- TASK LIST -->
+
+                            <div
+                                class="task-list"
+                                id="taskList"
+                            >
+
+                                <div class="task completed">
+
+                                    <span class="task-check">
+                                        ✓
+                                    </span>
+
+                                    <span>
+                                        Revise Trees
+                                    </span>
+
+                                </div>
+
+
+                                <div class="task completed">
+
+                                    <span class="task-check">
+                                        ✓
+                                    </span>
+
+                                    <span>
+                                        Revise Graphs
+                                    </span>
+
+                                </div>
+
+
+                                <div class="task">
+
+                                    <span class="task-check empty">
+                                        ○
+                                    </span>
+
+                                    <span>
+                                        Solve 3 Problems
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- STATIC BUTTON -->
+
+                            <button
+                                class="session-button"
+                                id="demoButton"
+                                type="button"
+                            >
+                                Start Focus Session
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             FEATURES
+             ========================================= -->
+
+        <section
+            class="features section section-light"
+            id="how-it-works"
+        >
+
+            <div class="section-container">
+
+
+                <div class="section-heading reveal">
+
+                    <p class="eyebrow">
+                        HOW IT WORKS
+                    </p>
+
+
+                    <h2>
+                        Less planning.
+                        <span>More doing.</span>
+                    </h2>
+
+
+                    <p>
+                        FocusFlow keeps your workflow simple:
+                        capture what matters, focus on one thing,
+                        and see your progress.
+                    </p>
+
+                </div>
+
+
+
+                <div class="feature-grid">
+
+
+                    <!-- CAPTURE -->
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            >
+
+                                <rect
+                                    x="5"
+                                    y="4"
+                                    width="14"
+                                    height="16"
+                                    rx="2"
+                                ></rect>
+
+                                <path d="M8 9h8"></path>
+
+                                <path d="M8 13h6"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Capture
+                        </h3>
+
+
+                        <p>
+                            Get everything out of your head.
+                        </p>
+
+
+                        <div class="mini-interface">
+
+                            <span>+</span>
+
+                            <span>
+                                Add a thought
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- FOCUS -->
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            >
+
+                                <circle
+                                    cx="12"
+                                    cy="12"
+                                    r="8"
+                                ></circle>
+
+                                <circle
+                                    cx="12"
+                                    cy="12"
+                                    r="3"
+                                ></circle>
+
+                                <path d="M12 2v3"></path>
+
+                                <path d="M12 19v3"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Focus
+                        </h3>
+
+
+                        <p>
+                            Choose the one thing that matters now.
+                        </p>
+
+
+                        <div class="focus-indicator">
+
+                            <span></span>
+
+                            ONE THING
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- REVIEW -->
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            >
+
+                                <path
+                                    d="M4 18l6-6 4 3 6-8"
+                                ></path>
+
+                                <path
+                                    d="M16 7h4v4"
+                                ></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>
+                            Review
+                        </h3>
+
+
+                        <p>
+                            See what actually moved forward.
+                        </p>
+
+
+                        <div class="mini-chart">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             PHILOSOPHY
+             ========================================= -->
+
+        <section class="philosophy section">
+
+            <div class="philosophy-container reveal">
+
+                <p class="eyebrow">
+                    THE FOCUSFLOW PRINCIPLE
+                </p>
+
+
+                <h2>
+                    Your task list shouldn't
+                    become another task.
+                </h2>
+
+
+                <p>
+                    FocusFlow isn't built to help you manage
+                    everything. It's built to help you decide
+                    what matters now.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             PROGRESS
+             ========================================= -->
+
+        <section
+            class="progress-section section section-light"
+            id="progress"
+        >
+
+            <div class="section-container">
+
+
+                <div class="section-heading reveal">
+
+                    <p class="eyebrow">
+                        YOUR PROGRESS
+                    </p>
+
+
+                    <h2>
+                        Progress should
+                        <span>feel visible.</span>
+                    </h2>
+
+
+                    <p>
+                        See where your attention went and what
+                        you actually accomplished.
+                    </p>
+
+                </div>
+
+
+
+                <div class="progress-dashboard reveal">
+
+
+                    <div class="progress-header">
+
+                        <div>
+
+                            <p class="card-label">
+                                THIS WEEK
+                            </p>
+
+
+                            <h3>
+                                Deep Work
+                            </h3>
+
+                        </div>
+
+
+                        <strong>
+                            82%
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="large-progress-track">
+
+                        <div class="large-progress-fill"></div>
+
+                    </div>
+
+
+
+                    <div class="week-days">
+
+                        <div class="day active">
+                            <span></span>
+                            <small>Mon</small>
+                        </div>
+
+                        <div class="day active">
+                            <span></span>
+                            <small>Tue</small>
+                        </div>
+
+                        <div class="day">
+                            <span></span>
+                            <small>Wed</small>
+                        </div>
+
+                        <div class="day active">
+                            <span></span>
+                            <small>Thu</small>
+                        </div>
+
+                        <div class="day active">
+                            <span></span>
+                            <small>Fri</small>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card">
+
+                            <strong>
+                                12
+                            </strong>
+
+                            <span>
+                                focus sessions
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                6h 40m
+                            </strong>
+
+                            <span>
+                                focused
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <p class="progress-note">
+                        Your focus is trending up ↑
+                    </p>
+
+
+                    <p class="sample-label">
+                        Sample product interface
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             CTA
+             ========================================= -->
+
+        <section
+            class="cta-section section"
+            id="cta"
+        >
+
+            <div class="cta-container reveal">
+
+                <div class="cta-glow"></div>
+
+
+                <p class="eyebrow">
+                    ONE THING AT A TIME
+                </p>
+
+
+                <h2>
+                    Start with one
+                    important thing.
+                </h2>
+
+
+                <p>
+                    FocusFlow helps you turn a crowded day
+                    into a clear next step.
+                </p>
+
+
+                <button
+                    class="button button-primary cta-button"
+                    id="ctaSignUpButton"
+                    type="button"
+                >
+                    Get Focused
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+         ========================================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <a
+                href="#hero"
+                class="brand"
+            >
+
+                <span class="brand-icon">
+
+                    <span class="brand-dot"></span>
+
+                </span>
+
+                <span>
+                    FocusFlow
+                </span>
+
+            </a>
+
+
+
+            <div class="footer-links">
+
+                <a href="#product">
+                    Product
+                </a>
+
+                <a href="#how-it-works">
+                    How it Works
+                </a>
+
+            </div>
+
+
+
+            <p class="copyright">
+                © 2026 FocusFlow
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         AUTHENTICATION MODAL
+         ========================================= -->
+
+    <div
+        class="auth-overlay"
+        id="authOverlay"
+        aria-hidden="true"
+    >
+
+        <div class="auth-modal">
+
+
+            <!-- CLOSE -->
+
+            <button
+                class="close-auth"
+                id="closeAuth"
+                aria-label="Close authentication window"
+                type="button"
+            >
+                ×
+            </button>
+
+
+
+            <!-- AUTH BRAND -->
+
+            <div class="auth-brand">
+
+                <span class="brand-icon">
+
+                    <span class="brand-dot"></span>
+
+                </span>
+
+                <span>
+                    FocusFlow
+                </span>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 SIGN IN
+                 ===================================== -->
+
+            <div
+                class="auth-panel"
+                id="signInPanel"
+            >
+
+                <p class="eyebrow">
+                    WELCOME BACK
+                </p>
+
+
+                <h2>
+                    Sign in to FocusFlow
+                </h2>
+
+
+                <p class="auth-description">
+                    Continue where you left off.
+                </p>
+
+
+
+                <form
+                    class="auth-form"
+                    id="signInForm"
+                >
+
+                    <label for="signInEmail">
+                        Email
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="signInEmail"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+
+                    <label for="signInPassword">
+                        Password
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="signInPassword"
+                        placeholder="••••••••"
+                        required
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="button button-primary auth-submit"
+                    >
+                        Sign In
+                    </button>
+
+                </form>
+
+
+
+                <p class="auth-switch">
+
+                    Don't have an account?
+
+                    <button
+                        type="button"
+                        id="showSignUp"
+                    >
+                        Sign up
+                    </button>
+
+                </p>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 SIGN UP
+                 ===================================== -->
+
+            <div
+                class="auth-panel hidden"
+                id="signUpPanel"
+            >
+
+                <p class="eyebrow">
+                    GET STARTED
+                </p>
+
+
+                <h2>
+                    Create your account
+                </h2>
+
+
+                <p class="auth-description">
+                    Start making space for what matters.
+                </p>
+
+
+
+                <form
+                    class="auth-form"
+                    id="signUpForm"
+                >
+
+                    <label for="signUpName">
+                        Name
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="signUpName"
+                        placeholder="Your name"
+                        required
+                    >
+
+
+                    <label for="signUpEmail">
+                        Email
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="signUpEmail"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+
+                    <label for="signUpPassword">
+                        Password
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="signUpPassword"
+                        placeholder="••••••••"
+                        required
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="button button-primary auth-submit"
+                    >
+                        Create Account
+                    </button>
+
+                </form>
+
+
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <button
+                        type="button"
+                        id="showSignIn"
+                    >
+                        Sign in
+                    </button>
+
+                </p>
+
+            </div>
+
+
+
+            <!-- DEMO MESSAGE -->
+
+            <p
+                class="demo-notice"
+                id="demoNotice"
+            >
+                Frontend demo — authentication is not connected.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
